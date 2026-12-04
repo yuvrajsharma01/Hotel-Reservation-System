@@ -1,0 +1,5 @@
+Search available rooms
+Select room type
+Enter check-in date
+Enter check-out date
+Confirm reservation
